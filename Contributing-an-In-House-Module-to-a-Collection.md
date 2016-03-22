@@ -1,0 +1,3 @@
+Oftentimes, one might write a module for in-house use, and polish it up over time until it becomes something useful for wider audiences. At this point, it may make sense for inclusion in a module collection, either in the standard distribution or in the [[Third Party Modules]] collection.
+
+Extricating the module from your Git history may seem daunting, but may be desirable to showcase the process your module went through to get to the point it is at today.
